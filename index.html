@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Menezes - Cortes e Estilo</title>
+    <style>
+        /* Estilos CSS adaptados para a barbearia */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        /* --- Seção de Cabeçalho --- */
+        .header {
+            text-align: center;
+            padding: 80px 20px;
+            background: url('images/banner.jpg') no-repeat center center/cover;
+            color: white;
+            position: relative;
+        }
+        .header::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 1;
+        }
+        .header .content {
+            position: relative;
+            z-index: 2;
+        }
+        .header h1 {
+            font-size: 3.5em;
+            margin: 0;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px #000;
+        }
+        .header p {
+            font-size: 1.2em;
+            text-shadow: 1px 1px 2px #000;
+        }
+        /* --- Seção de Serviços e Preços --- */
+        .servicos {
+            padding: 60px 0;
+            text-align: center;
+        }
+        .servicos h2 {
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            color: #d4af37; /* Dourado */
+        }
+        .servicos-lista {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            list-style: none;
+            padding: 0;
+        }
+        .servicos-item {
+            background-color: #222;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s;
+        }
+        .servicos-item:hover {
+            transform: translateY(-5px);
+        }
+        .servicos-item h3 {
+            margin: 0 0 10px 0;
+            color: #d4af37;
+        }
+        /* --- Seção de Galeria --- */
+        .galeria {
+            background-color: #1c1c1c;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .galeria h2 {
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            color: #d4af37;
+        }
+        .galeria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .galeria-item img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s;
+        }
+        .galeria-item img:hover {
+            transform: scale(1.05);
+        }
+        /* --- Seção de Contato/Sobre Nós --- */
+        .contato {
+            padding: 60px 0;
+            text-align: center;
+            background-color: #121212;
+        }
+        .contato h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #d4af37;
+        }
+        .sobre-profissional-conteudo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+        .foto-profissional {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 50%; /* Deixa a imagem redonda */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        .texto-e-contato {
+            text-align: left;
+            max-width: 450px;
+        }
+        .texto-e-contato p {
+            margin-bottom: 20px;
+        }
+        .numero-whatsapp-texto {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #f0f0f0;
+            margin-bottom: 20px;
+        }
+        .numero-whatsapp-texto a {
+            color: inherit;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .icone-whatsapp {
+            width: 24px;
+            height: 24px;
+        }
+        .botao {
+            display: inline-block;
+            background-color: #d4af37;
+            color: #121212;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .botao:hover {
+            background-color: #c09f25;
+        }
+        /* --- Rodapé --- */
+        .footer {
+            text-align: center;
+            padding: 20px 0;
+            background-color: #0d0d0d;
+            border-top: 1px solid #333;
+        }
+        /* --- Responsividade para celular --- */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.5em;
+            }
+            .servicos-lista, .galeria-grid {
+                grid-template-columns: 1fr;
+            }
+            .sobre-profissional-conteudo {
+                flex-direction: column;
+                text-align: center;
+            }
+            .texto-e-contato {
+                text-align: center;
+            }
+            .numero-whatsapp-texto a {
+                justify-content: center;
+            }
+            <style>
+    /* ... (outros códigos CSS aqui) ... */
+
+    /* Regras para o cabeçalho com a logo */
+    .header-titulo {
+        display: flex; /* Permite colocar a logo e o título lado a lado */
+        align-items: center; /* Centraliza a logo e o título verticalmente */
+        justify-content: center; /* Centraliza o bloco inteiro horizontalmente */
+        gap: 15px; /* Espaço entre a logo e o título */
+    }
+
+    .logo {
+        width: 60px; /* Tamanho da sua logo. Você pode ajustar este valor. */
+        height: auto;
+    }
+    /* --- Seção de Contato/Sobre Nós --- */
+.contato {
+    padding: 60px 0;
+    text-align: center;
+    background-color: #121212;
+}
+.contato h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #d4af37;
+}
+.sobre-profissional-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 800px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+.foto-profissional {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%; /* Deixa a imagem redonda */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+.texto-e-contato {
+    text-align: left;
+    max-width: 450px;
+}
+.texto-e-contato p {
+    margin-bottom: 20px;
+}
+.numero-whatsapp-texto {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #f0f0f0;
+    margin-bottom: 20px;
+}
+.numero-whatsapp-texto a {
+    color: inherit;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.icone-whatsapp {
+    width: 24px;
+    height: 24px;
+}
+.botao {
+    display: inline-block;
+    background-color: #d4af37;
+    color: #121212;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.botao:hover {
+    background-color: #c09f25;
+}
+/* --- Rodapé --- */
+.footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #0d0d0d;
+    border-top: 1px solid #333;
+}
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+.icone-social {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s;
+}
+.icone-social:hover {
+    transform: scale(1.1);
+}
+/* --- Responsividade para celular --- */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 2.5em;
+    }
+    .servicos-lista, .galeria-grid {
+        grid-template-columns: 1fr;
+    }
+    .sobre-profissional-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+    .texto-e-contato {
+        text-align: center;
+    }
+    .numero-whatsapp-texto a {
+        justify-content: center;
+    }
+}
+/* --- Responsividade para celular --- */
+    @media (max-width: 768px) {
+        .header h1 {
+            font-size: 2.5em;
+        }
+
+        .header-titulo {
+            flex-direction: column; /* Coloca a logo e o título um abaixo do outro */
+            gap: 10px; /* Reduz o espaço entre eles */
+        }
+        
+        .logo {
+            width: 50px; /* Tamanho da logo no celular */
+        }
+
+        .servicos-lista, .galeria-grid {
+            grid-template-columns: 1fr; /* Coloca os itens em uma única coluna */
+        }
+
+        .sobre-profissional-conteudo {
+            flex-direction: column; /* Coloca a foto e o texto um abaixo do outro */
+            text-align: center; /* Centraliza o texto */
+        }
+
+        .texto-e-contato {
+            text-align: center;
+        }
+        
+        .numero-whatsapp-texto a {
+            justify-content: center; /* Centraliza o texto e o ícone do WhatsApp */
+        }
+
+        .social-icons {
+            flex-direction: row; /* Mantém os ícones lado a lado */
+            justify-content: center; /* Centraliza os ícones no rodapé */
+            gap: 20px;
+        }
+    }
+</style>
+        }
+    </style>
+</head>
+<body>
+        <header class="header">
+    <div class="content">
+        <div class="header-titulo">
+            <img src="images/logo-barbearia.jpg" alt="Logo Barbearia Pérola Menezes" class="logo">
+            <h1>Barbeira Pérola Menezes</h1>
+        </div>
+        <p>Onde o estilo encontra a perfeição.</p>
+    </div>
+        </header>
+
+    <section class="servicos">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <ul class="servicos-lista">
+                <li class="servicos-item">
+                    <h3>Corte</h3>
+                    <p>A partir de R$ 30,00</p>
+                </li>
+                <li class="servicos-item">
+                    <h3>Barba</h3>
+                    <p>A partir de R$ 20,00</p>
+                </li>
+                <li class="servicos-item">
+                    <h3>Sobrancelha</h3>
+                    <p>A partir de R$ 15,00</p>
+                </li>
+                <li class="servicos-item">
+                    <h3>Alisante</h3>
+                    <p>A partir de R$ 20,00</p>
+                </li>
+                <li class="servicos-item">
+                    <h3>Pezinho</h3>
+                    <p>A partir de R$ 10,00</p>
+                </li>
+                <li class="servicos-item">
+                    <h3>Tranças</h3>
+                    <p>A combinar valor</p>
+                </li>
+                <li class="servicos-item">
+                    <h3>Pigmentação</h3>
+                    <p>A partir de R$ 15,00</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="galeria">
+        <div class="container">
+            <h2>Galeria de Estilos</h2>
+            <div class="galeria-grid">
+                <div class="galeria-item">
+                    <img src="images/corte-1.jpg" alt="Corte de cabelo 1">
+                </div>
+                <div class="galeria-item">
+                    <img src="images/corte-2.jpg" alt="Corte de cabelo 2">
+                </div>
+                <div class="galeria-item">
+                    <img src="images/corte-trança.jpg" alt="Tranças">
+                </div>
+                <div class="galeria-item">
+                    <img src="images/trança-2.jpg" alt="Profissional da barbearia">
+                </div>
+                 <div class="galeria-item">
+                    <img src="images/corte-3.jpg" alt="Corte de cabelo 3">
+                </div>
+                <div class="galeria-item">
+                    <img src="images/corte-4.jpg" alt="Corte de cabelo 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section class="contato">
+    <div class="container">
+        <h2>Sobre Mim</h2>
+        <div class="sobre-profissional-conteudo">
+            <img src="images/foto-profissional.jpg" alt="Foto da profissional da Barbearia Menezes" class="foto-profissional">
+            <div class="texto-e-contato">
+                <p>Olá, sou a barbeira Pérola Menezes com anos de experiência, dedicação e paixão, transformo o visual e a autoestima dos meus clientes. Trabalho com os melhores produtos e técnicas para garantir um resultado impecável. Venha nos visitar!</p>
+                <p class="numero-whatsapp-texto">
+                    <a href="https://api.whatsapp.com/send?phone=61991805388" target="_blank">
+                     <p>Contato: (61) 991805388</p>   
+                    </a>
+                </p>
+                <a href="https://api.whatsapp.com/send?phone=61991805388" class="botao" target="_blank">Agende seu horário pelo WhatsApp</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="social-icons">
+           </a>
+            <p>@menezesbarber_01</p>
+        </div>
+        
+    </div>
+</footer>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Barbearia Menezes. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
